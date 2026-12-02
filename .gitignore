@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# PyInstaller 产物（exe 走 Release 附件，不进版本库）
+build/
+dist/
+*.spec
+*.exe
+
+# 编辑器
+.idea/
+.vscode/
+*.swp
