@@ -4,8 +4,9 @@
 
 ## 直接下载使用
 
-到 [Releases](../../releases) 下载 `六合一工具集成.exe`（约 10 MB，PyInstaller 打包），双击即可运行，**不需要装 Python**。
+到 [Releases](../../releases) 下载 `liuheyi-tools-v1.0.0.exe`（约 10 MB，PyInstaller 打包的单文件程序），双击即可运行，**不需要装 Python**。
 
+> 文件名用了拼音是因为 GitHub 不支持中文的 Release 资产名，功能与原 `六合一工具集成.exe` 完全一致，重不重命名都能跑。
 > exe 不进版本库，只作为 Release 附件提供——避免每次 clone 都拖一个 10 MB 的二进制。
 
 ## 从源码运行
